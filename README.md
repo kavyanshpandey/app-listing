@@ -1,15 +1,8 @@
-# WorthMyTime app landing page
+# WorthMyTime app listing
 
-Static GitHub Pages-ready landing page for the WorthMyTime APK.
+Landing page and public Android APK download hub for WorthMyTime.
 
-## Add the APK link
-
-Edit `site-config.js` and replace `URL_1` with the public GitHub release asset URL, for example:
-
-```js
-window.WORTHMYTIME_CONFIG = {
-  downloadUrl: "https://github.com/USERNAME/REPOSITORY/releases/latest/download/WorthMyTime.apk"
-};
-```
+- Website: https://apps.nexynta.com/
+- Download: https://github.com/kavyanshpandey/app-listing/releases/latest/download/WorthMyTime-release.apk
 
 The site is intentionally static: no server, database, or user data is collected.
