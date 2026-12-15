@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#d7ff62" />
+    <meta name="description" content="WorthMyTime helps you see what your purchases really cost in working time." />
+    <title>WorthMyTime — Make your time count.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar shell">
+      <a class="wordmark" href="#top" aria-label="WorthMyTime home">WorthMyTime<span class="dot">.</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#screenshots">Inside the app</a>
+        <a class="nav-download" href="#download">Get the app</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero shell">
+        <div class="hero-copy">
+          <p class="eyebrow">A better way to think about spending</p>
+          <h1>Make your<br /><em>time</em> count.</h1>
+          <p class="lede">WorthMyTime turns the price of a purchase into the hours it takes to earn it—so you can spend with more clarity.</p>
+          <div class="hero-actions" id="download">
+            <a class="button button-dark" data-download href="#download">Download for Android <span aria-hidden="true">↗</span></a>
+            <span class="microcopy">Free to use · Your data stays on your device</span>
+          </div>
+          <div class="hero-note"><span class="status-dot"></span><span>Currently available as an Android APK</span></div>
+        </div>
+        <div class="hero-art" aria-label="WorthMyTime app preview">
+          <div class="sun"></div>
+          <div class="hero-phone phone-frame"><img src="assets/wmt-dashboard.png" alt="WorthMyTime dashboard showing effective hourly pay" /></div>
+          <div class="float-card float-card-top"><span>TIME IS</span><strong>YOUR<br />REAL<br />CURRENCY.</strong></div>
+          <div class="float-card float-card-bottom"><span>THIS PURCHASE</span><strong>≈ 352 hours</strong></div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="WorthMyTime highlights">
+        <div class="ticker-track"><span>PRICE → TIME</span><span>BUY WITH INTENTION</span><span>MAKE YOUR TIME COUNT</span><span>PRICE → TIME</span><span>BUY WITH INTENTION</span></div>
+      </section>
+
+      <section class="intro shell" id="how-it-works">
+        <div class="section-label">01 / The idea</div>
+        <div class="intro-content">
+          <h2>Every price has<br /><span>a time tag.</span></h2>
+          <p>WorthMyTime gives every purchase a little more context. Add your pay profile, log the things you’re considering, and see the working hours behind the price.</p>
+        </div>
+        <div class="principles"><div><b>01</b><strong>See the cost</strong><span>Translate money into working time.</span></div><div><b>02</b><strong>Set what matters</strong><span>Keep goals visible and moving.</span></div><div><b>03</b><strong>Choose better</strong><span>Spend in line with your real priorities.</span></div></div>
+      </section>
+
+      <section class="gallery-section" id="screenshots">
+        <div class="shell gallery-heading"><div class="section-label">02 / Inside the app</div><h2>A calmer way<br /><span>to decide.</span></h2><p>Simple screens for the decisions that add up.</p></div>
+        <div class="gallery shell" role="region" aria-label="App screenshots">
+          <button class="gallery-arrow prev" aria-label="Previous screenshot">←</button>
+          <div class="gallery-track">
+            <figure class="shot active"><img src="assets/wmt-dashboard.png" alt="Dashboard with effective hourly pay and saved purchases" /><figcaption><b>01</b><span>Your snapshot</span></figcaption></figure>
+            <figure class="shot"><img src="assets/wmt-purchases.png" alt="Purchases screen showing items and working hours" /><figcaption><b>02</b><span>Your record</span></figcaption></figure>
+            <figure class="shot"><img src="assets/wmt-pay-profile.png" alt="Working time profile form" /><figcaption><b>03</b><span>Your profile</span></figcaption></figure>
+            <figure class="shot"><img src="assets/wmt-goals.png" alt="Goals screen with progress cards" /><figcaption><b>04</b><span>What matters</span></figcaption></figure>
+            <figure class="shot"><img src="assets/wmt-settings.png" alt="Settings and local data screen" /><figcaption><b>05</b><span>Your preferences</span></figcaption></figure>
+          </div>
+          <button class="gallery-arrow next" aria-label="Next screenshot">→</button>
+        </div>
+        <div class="gallery-dots shell" aria-label="Choose screenshot"><button class="active" aria-label="Screenshot 1"></button><button aria-label="Screenshot 2"></button><button aria-label="Screenshot 3"></button><button aria-label="Screenshot 4"></button><button aria-label="Screenshot 5"></button></div>
+      </section>
+
+      <section class="download-section shell">
+        <div class="download-panel"><div><div class="section-label">03 / Ready when you are</div><h2>Spend your<br /><em>hours</em> well.</h2><p>Download WorthMyTime and make the invisible cost of a purchase visible.</p></div><a class="button button-light" data-download href="#download">Download APK <span aria-hidden="true">↗</span></a></div>
+      </section>
+    </main>
+    <footer class="footer shell"><a class="wordmark" href="#top">WorthMyTime<span class="dot">.</span></a><span>Made for more intentional days.</span><span>© 2026</span></footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="site-config.js"></script><script src="app.js"></script>
+  </body>
+</html>
